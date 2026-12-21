@@ -27,7 +27,7 @@ class Xray < Formula
 
   resource "geosite" do
     url "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat"
-    sha256 "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602" # GeoSite
+    sha256 "a5cb3b92ad037a8dd2c7e92e6e73ee108113df53a31ef40dd1fbe4dacb84c376" # GeoSite
   end
 
   def install
