@@ -4,8 +4,13 @@ set -Eeuo pipefail
 TAGS_RESPONSE=$(mktemp)
 trap 'rm -f "$TAGS_RESPONSE" Xray-macos-64.zip Xray-macos-arm64-v8a.zip config_client.json geoip.dat geosite.dat' EXIT
 
+TAGS_HEADERS=(-H 'Accept: application/vnd.github.v3+json')
+if [[ -n "${GITHUB_TOKEN:-}" ]]; then
+    TAGS_HEADERS+=(-H "Authorization: Bearer $GITHUB_TOKEN")
+fi
+
 if ! curl -fsSL --retry 3 --retry-delay 2 --retry-all-errors \
-    -H 'Accept: application/vnd.github.v3+json' \
+    "${TAGS_HEADERS[@]}" \
     'https://api.github.com/repos/XTLS/Xray-core/tags?per_page=100' \
     -o "$TAGS_RESPONSE"; then
     echo "failed to fetch Xray-core tags from GitHub" >&2
