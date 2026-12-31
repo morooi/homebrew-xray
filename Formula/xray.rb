@@ -3,16 +3,16 @@ class Xray < Formula
   homepage "https://xtls.github.io/"
   
   on_intel do
-    url "https://github.com/XTLS/Xray-core/releases/download/v26.12.22/Xray-macos-64.zip"
-    sha256 "feb840618e02b5df981a920f19b00222c5ff939dfde8e56ac2f7b2cf5a91e6da" # Intel
+    url "https://github.com/XTLS/Xray-core/releases/download/v26.12.31/Xray-macos-64.zip"
+    sha256 "b0867179d26375fbb77849e4e55bcd82a153646eb240d462b78cf5d78ba5ad1d" # Intel
   end
 
   on_arm do
-    url "https://github.com/XTLS/Xray-core/releases/download/v26.12.22/Xray-macos-arm64-v8a.zip"
-    sha256 "c3557df4142391c5d10e9f05ef35bd7ed5ea0bb6e6d847eeb03ec350db2f130d" # Apple Silicon
+    url "https://github.com/XTLS/Xray-core/releases/download/v26.12.31/Xray-macos-arm64-v8a.zip"
+    sha256 "02636a54a2ebc5c2783eff93607c038940eb60105a53ecf94e7fc3501d63a069" # Apple Silicon
   end
   
-  version "26.12.22"
+  version "26.12.31"
   license "MPL-2.0"
 
   resource "config" do
