@@ -22,12 +22,12 @@ class Xray < Formula
 
   resource "geoip" do
     url "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geoip.dat"
-    sha256 "ee2eef2e340ee28729eb2a81929e20fc4662a98151f893f1a04bf4b275606ffc" # GeoIP
+    sha256 "3886f20a9b8bc0f3e0eddac56b400f6d2a8ea1b31a2537d59e9872ae7826070d" # GeoIP
   end
 
   resource "geosite" do
     url "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat"
-    sha256 "e54bde4aa4815a0c31c1ce3d56b2c7a4d92bc91fe11156c61d99b644db9f6322" # GeoSite
+    sha256 "908330c5c5a0febb2049a21e38399638171241d2f8ddd8b8b71f42acad227243" # GeoSite
   end
 
   def install
